@@ -6,6 +6,15 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 ## [0.23.6] - 2026-12-26
 
+### Automated Daily Build
+- Verified components: Zola `0.23.6`, Rust `1.100.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (16 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/zola@sha256:4d5429bc3262311188746e56ae036297c141044510b2e95cc900d9f8a924d77f` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+## [0.23.6] - 2026-12-26
+
 ### Initial Hardened Multi-Arch Release
 - Added hardened, source-built, rootless multi-arch (`linux/amd64`, `linux/arm64`) Zola (`0.23.6`) image on Debian 13 (`trixie-slim`).
 - Compiled from official Rust source with updated crate dependencies (`cargo update`), stripped `/usr/local/bin/zola` binary, minimal runtime libraries (`ca-certificates`, `tzdata`), native `USER 10001:10001` (`zola`), `WORKDIR /site`, `EXPOSE 1111/tcp`, and flattened `FROM scratch` final stage for maximum Dive efficiency.
