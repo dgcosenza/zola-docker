@@ -1,0 +1,17 @@
+name: Public content check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  public-check:
+    name: Public content check
+    permissions:
+      contents: read
+    uses: dgcosenza/dgcosenza.github.io/.github/workflows/reusable-public-check.yml@0be0b9bef83ce52eef0da91d1685ef46c9b6ed3f

@@ -1,0 +1,17 @@
+name: Gitleaks secret scan
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  gitleaks:
+    name: Gitleaks secret scan
+    permissions:
+      contents: read
+    uses: dgcosenza/dgcosenza.github.io/.github/workflows/reusable-gitleaks.yml@0be0b9bef83ce52eef0da91d1685ef46c9b6ed3f

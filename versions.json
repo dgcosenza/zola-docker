@@ -1,0 +1,32 @@
+{
+  "image": "dgcosenza/zola",
+  "upstream_name": "getzola/zola",
+  "upstream_license": "EUPL-1.2",
+  "packaging_license": "MIT",
+  "upstream_version": "0.23.6",
+  "changelog_version": "0.23.6",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "sizes_mb": {
+    "amd64": "0.0",
+    "arm64": "0.0"
+  },
+  "signed": true,
+  "slsa_provenance": true,
+  "components": {
+    "Zola": "0.23.6",
+    "Rust": "1.100.1",
+    "Base OS": "Debian 13 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+  "debian_version": "13",
+  "build_date": "2026-12-26",
+  "built_at_utc": "2026-12-26T00:00:00Z",
+  "image_digest": "",
+  "ghcr_digest": "",
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}

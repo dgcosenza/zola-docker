@@ -1,0 +1,28 @@
+services:
+  zola-serve:
+    image: dgcosenza/zola:latest
+    container_name: zola-dev
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=64m
+    volumes:
+      - ./site:/site:ro
+    ports:
+      - "127.0.0.1:1111:1111"
+    environment:
+      TZ: UTC
+    command:
+      - serve
+      - --interface
+      - 0.0.0.0
+      - --port
+      - "1111"
+      - --output-dir
+      - /tmp/public
+      - --force
+      - --drafts
