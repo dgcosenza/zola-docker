@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/zola` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [0.23.6] - 2026-12-27
+
+### Automated Daily Build
+- Verified components: Zola `0.23.6`, Rust `1.100.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (16 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/zola@sha256:5ee0653ebd5ea30b8121e4a1a1060277f6f515a96736bd9c108910d6a8fe5397` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [0.23.6] - 2026-12-26
 
 ### Automated Daily Build
