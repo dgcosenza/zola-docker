@@ -63,9 +63,9 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 48.8 MB, arm64: 48.8 MB` |
 | Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/zola@sha256:40c08b6651fbcbb154beba18ade5d93910af192cb87dcf42689fac84459795a4` |
-| GHCR mirror | `ghcr.io/dgcosenza/zola@sha256:40c08b6651fbcbb154beba18ade5d93910af192cb87dcf42689fac84459795a4` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zola@sha256:40c08b6651fbcbb154beba18ade5d93910af192cb87dcf42689fac84459795a4` |
+| Published multi-arch digest | `dgcosenza/zola@sha256:da84eb8afe2eaa541574f00072606a9598aff49d51a5370bd939115417bb1497` |
+| GHCR mirror | `ghcr.io/dgcosenza/zola@sha256:da84eb8afe2eaa541574f00072606a9598aff49d51a5370bd939115417bb1497` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zola@sha256:da84eb8afe2eaa541574f00072606a9598aff49d51a5370bd939115417bb1497` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
 
