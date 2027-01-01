@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (DevOps, Git & Tooling):** Single-binary Rust static site generator with built-in Sass compilation, syntax highlighting, and search indexing for fast zero-dependency docs and blogs.
+
 A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Zola](https://www.getzola.org/), the fast single-binary Rust static site generator with built-in Tera templates, Grass Sass compilation, syntax highlighting, image processing, link checking, and live-reload preview server. Compiled natively from official Rust source with updated dependencies and copied into a minimal flattened runtime stage. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/zola`](https://hub.docker.com/r/dgcosenza/zola)
