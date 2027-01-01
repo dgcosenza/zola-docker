@@ -1,1 +1,1 @@
-Hardened multi-arch Zola Rust static site generator on Debian 13 (trixie-slim, rootless, 0 CVEs).
+Zola single-binary Rust static site generator with built-in Sass. Rootless Debian 13, 0 CVEs.
