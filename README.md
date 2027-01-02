@@ -63,11 +63,11 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Rust | `1.101.0` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 48.8 MB, arm64: 48.8 MB` |
-| Last verified build (UTC) | `2027-01-01` |
-| Published multi-arch digest | `dgcosenza/zola@sha256:e98e3f683df56762baec3197c51a3dca673dc5f718978ff963d581b80b76250f` |
-| GHCR mirror | `ghcr.io/dgcosenza/zola@sha256:e98e3f683df56762baec3197c51a3dca673dc5f718978ff963d581b80b76250f` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zola@sha256:e98e3f683df56762baec3197c51a3dca673dc5f718978ff963d581b80b76250f` |
+| Compressed size (per arch) | `amd64: 48.9 MB, arm64: 48.8 MB` |
+| Last verified build (UTC) | `2027-01-02` |
+| Published multi-arch digest | `dgcosenza/zola@sha256:69438dbec387f7cf365769b61115f5c100a2ac1d0c86bddcc9c2306f7b4c214a` |
+| GHCR mirror | `ghcr.io/dgcosenza/zola@sha256:69438dbec387f7cf365769b61115f5c100a2ac1d0c86bddcc9c2306f7b4c214a` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zola@sha256:69438dbec387f7cf365769b61115f5c100a2ac1d0c86bddcc9c2306f7b4c214a` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 
